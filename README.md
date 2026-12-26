@@ -6,7 +6,9 @@
 
 <p align="center"><a href="https://github.com/noburuboer/gta6-no-relationship/releases/latest"><b>Download the latest release</b></a> · <a href="https://github.com/noburuboer/gta6-relationship-editor">Relationship Editor</a> · <a href="https://github.com/noburuboer/gta6-no-honor">No Honor</a></p>
 
-<p align="center"><sub>If it helped you, a ⭐ on GitHub helps other players find it.</sub></p>
+<p align="center"><img src="assets/milestone-1000.png" alt="Thank you for 1,000 downloads" width="75%"></p>
+
+<p align="center"><sub>Thank you to everyone who downloaded it, starred it and told others. If it helped you, a ⭐ on GitHub helps other players find it.</sub></p>
 
 ## What it does
 
