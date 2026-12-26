@@ -18,6 +18,12 @@ Open **VISE Menu (Insert or F4) › Extensions & Custom Menus › No Relationshi
 - **Keep them Hot Together**: on or off. When it is off, the game's own relationship takes over from where it is.
 - **Show the relationship**: what the pause menu's JASON & LUCIA page shows now, and its value.
 
+## Hide the pop-ups
+
+The game can still show a small notice on the right when something hurts the relationship. With No Relationship on, it changes nothing: Jason and Lucia stay Hot Together.
+
+To hide it, open this in the game: **Settings › UI › HUD Notifications › Relationship › Off**.
+
 You can see the relationship in the pause menu (**View**, or **V** on a keyboard) on the **JASON & LUCIA** page.
 
 To uninstall, delete the file. Your saves keep the relationship the mod last held.
