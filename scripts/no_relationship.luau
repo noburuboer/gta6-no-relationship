@@ -1,4 +1,4 @@
--- No Relationship 1.0.0: Jason and Lucia stay Hot Together. Nothing the
+-- No Relationship 1.0.1: Jason and Lucia stay Hot Together. Nothing the
 -- game counts makes their relationship worse: the mod puts it back the next frame.
 -- A VISE Luau script for GTA VI 1.0.2.1.
 --
@@ -9,7 +9,7 @@
 -- By noburu (Fluxer: noburu#5904). https://github.com/noburuboer/gta6-no-relationship
 
 local EDITION = "no_relationship"
-local VERSION = "1.0.0"
+local VERSION = "1.0.1"
 
 -- Settings: what the mod starts with. The menu's switch, once used, wins (it
 -- is remembered).
