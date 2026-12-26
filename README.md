@@ -45,8 +45,8 @@ Every PC port VISE supports, with any launcher or none. All it needs is GTA VI *
 | **VODKA**, **VODKA-RDNA** | Easy Setup, or VODKA's own **Mods › VISE** tab and the script by hand |
 | **LarpCity / CNF-Larp**, **Larp-AMD**, Smoothlarp, larp-more-better | Easy Setup (it picks the `bin` folder with `larp.exe`) |
 | **VIctory-Bogdy** | Easy Setup (it finds the version the VIctory-Bogdy Launcher uses) |
-| **GIMZZY**, **ReVive**, **DarlingLucia**, **Clancy**, **JustCity**, **Kestrel-Next**, Palmline, ReVIctory, Vesper, Darner, Foxhound and the other runners VISE knows | Easy Setup |
-| **Kelvaroq** | Add VISE for Kelvaroq as a script hook ([VISE's guide](https://github.com/letilav0/VISE/blob/main/docs/kelvaroq.md)), then the Easy Setup puts the mod beside the hook |
+| **GIMZZY**, **ReVive**, **DarlingLucia**, **Clancy**, **JustCity**, **Kestrel-Next**, Palmline, ReVIctory, Vesper, Darner, Foxhound, CoinTosser, LarpSandwich, LMB, Hustler, Yotikz, ViBox and the other runners VISE knows (60+) | Easy Setup |
+| **Kelvaroq**, **Coroq** | Add VISE for Kelvaroq as a script hook ([VISE's guide](https://github.com/letilav0/VISE/blob/main/docs/kelvaroq.md)), then the Easy Setup puts the mod beside the hook |
 | **VIctory-xmem / xmem**, **PengVIn** (Linux) | Install VISE with its `Install-VISE.sh`, then run `./install-linux.sh` from the release |
 
 Tested in the game on VODKA; the other ports run the same VISE and the same game build.
@@ -67,7 +67,7 @@ Tell other players on **[No Relationship on PortWatch](https://portwatch-vi.xyz/
 The setup:
 - finds your runner (any of the ports above) wherever your launcher keeps it, or the VISE for Kelvaroq hook;
 - installs or updates [VISE](https://github.com/letilav0/VISE) from its official releases, after checking the download's SHA-256 against VISE's own list (not for Kelvaroq, whose VISE hook has its own bundle);
-- puts the mod in place.
+- puts the mod in place, and shows how to [hide the game's pop-ups](#hide-the-pop-ups).
 
 It needs no admin rights and changes nothing outside the runner's folder. **Uninstall No Relationship.cmd** removes the mod again.
 
@@ -79,6 +79,7 @@ It needs no admin rights and changes nothing outside the runner's folder. **Unin
 2. Copy `scripts/no_relationship.luau` from `NoRelationship-….zip` into the `scripts` folder next to your runner's exe.
    Kelvaroq: into the `scripts` folder beside `vise_kelvaroq_hook.dll`. Linux: `./install-linux.sh` does it for you.
 3. Start the game. A notice says No Relationship is on.
+4. Optional: [hide the pop-ups](#hide-the-pop-ups).
 
 ## In the game
 
@@ -86,10 +87,23 @@ Open **VISE Menu** (**Insert**, or **F4** on older installs) › **Extensions & 
 - **Keep them Hot Together**: on or off. When it is off, the game's own relationship takes over from where it is.
 - **Show the relationship**: what the JASON & LUCIA page shows now, and its value.
 
+## Hide the pop-ups
+
+The game can still show a small notice on the right when something hurts the relationship. With No Relationship on, it changes nothing: Jason and Lucia stay Hot Together.
+
+To hide it, open this in the game:
+
+> **Settings › UI › HUD Notifications › Relationship › Off**
+
+It is the game's own setting, so it works on every port. You only do it once, and you can switch it back on in the same place.
+
 ## FAQ
 
 **Which launchers and builds does it work with?**
 All ports VISE supports, with any launcher or with none: see [Works with](#works-with). All you need is GTA VI **1.0.2.1** and VISE.
+
+**I still see a relationship notice. Does the mod work?**
+Yes. It is only the game's notice, and the relationship stays Hot Together. You can [hide the pop-ups](#hide-the-pop-ups).
 
 **I can't find the menu.**
 VISE 0.6 and newer open their menu with **Insert** (an older VISE that was updated keeps **F4**). On a controller: **LB + D-pad right**. Then **Extensions & Custom Menus**. `vise.log` beside your runner's exe has a line starting with `no relationship: ` once the mod runs.

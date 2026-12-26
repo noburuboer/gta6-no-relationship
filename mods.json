@@ -3,7 +3,7 @@
   "id": "no-relationship",
   "name": "No Relationship",
   "description": "Jason and Lucia's relationship stays Hot Together (4/4). Nothing the game counts makes it worse. Switch it off in VISE Menu (Insert or F4) > Extensions & Custom Menus > No Relationship.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "noburu",
   "type": "luau",
   "target_build": "1.0.2.1",
